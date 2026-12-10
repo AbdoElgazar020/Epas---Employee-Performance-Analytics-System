@@ -1,0 +1,20 @@
+{
+  "model_version": "epas-dual-ensemble-v1.0",
+  "dataset_records": 2852,
+  "unique_employees": 750,
+  "num_features": 17,
+  "sensitive_attributes_used": 0,
+  "task1_current_level_metrics": {
+    "static_kpi_baseline_accuracy": 0.7378,
+    "test_accuracy": 0.9371,
+    "test_macro_f1": 0.9412,
+    "test_roc_auc_ovr": 0.9959,
+    "test_log_loss": 0.1444
+  },
+  "task2_next_quarter_outlook_metrics": {
+    "test_accuracy": 0.9143,
+    "test_macro_f1": 0.9165,
+    "test_roc_auc_ovr": 0.983,
+    "test_log_loss": 0.2223
+  }
+}
